@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIYOMUKIZA EDDY - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#5D5CDE',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-white min-h-screen">
+    <!-- Dark mode detection script -->
+    <script>
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+            if (event.matches) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        });
+    </script>
+
+    <!-- Header/Navigation -->
+    <nav class="bg-white dark:bg-gray-800 shadow-sm border-b border-gray-200 dark:border-gray-700 sticky top-0 z-10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <h1 class="text-xl font-bold text-primary">NIYOMUKIZA EDDY</h1>
+                <div class="hidden sm:flex space-x-6">
+                    <a href="#about" class="text-gray-600 dark:text-gray-300 hover:text-primary transition-colors">About</a>
+                    <a href="#academics" class="text-gray-600 dark:text-gray-300 hover:text-primary transition-colors">Academics</a>
+                    <a href="#subjects" class="text-gray-600 dark:text-gray-300 hover:text-primary transition-colors">Subjects</a>
+                    <a href="#contact" class="text-gray-600 dark:text-gray-300 hover:text-primary transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+            <!-- Profile Image Placeholder -->
+            <div class="mb-8">
+                <div class="w-32 h-32 sm:w-40 sm:h-40 mx-auto rounded-full bg-gradient-to-br from-primary to-purple-600 flex items-center justify-center text-white text-4xl sm:text-5xl font-bold shadow-lg">
+                    NE
+                </div>
+                <p class="text-sm text-gray-500 dark:text-gray-400 mt-2">Profile Image Placeholder</p>
+            </div>
+            
+            <h2 class="text-4xl sm:text-5xl font-bold mb-4 bg-gradient-to-r from-primary to-purple-600 bg-clip-text text-transparent">
+                NIYOMUKIZA EDDY
+            </h2>
+            <p class="text-xl text-gray-600 dark:text-gray-300 mb-6">
+                Grade 12 Science Student
+            </p>
+            <p class="text-lg text-gray-500 dark:text-gray-400 max-w-2xl mx-auto">
+                Passionate about scientific discovery and academic excellence, specializing in Physics, Chemistry, and Biology at Liquidnet Family High School.
+            </p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-gray-50 dark:bg-gray-800 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <h3 class="text-3xl font-bold text-center mb-12">About Me</h3>
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h4 class="text-xl font-semibold mb-4 text-primary">Personal Background</h4>
+                    <p class="text-gray-600 dark:text-gray-300 mb-4">
+                        I am NIYOMUKIZA EDDY, a dedicated Grade 12 student at Liquidnet Family High School, located in the inspiring environment of Agahozo Shalom Youth Village. My academic journey is focused on the fascinating world of sciences.
+                    </p>
+                    <p class="text-gray-600 dark:text-gray-300 mb-4">
+                        Beyond academics, I excel in public speaking and leadership. I proudly lead the Gavel Club, which has significantly enhanced my communication and presentation skills. Last year, I had the honor of participating in Model United Nations (MUN), where I further developed my debate and diplomatic abilities.
+                    </p>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        I believe in the power of scientific knowledge to transform our understanding of the world and contribute to meaningful solutions for society's challenges.
+                    </p>
+                </div>
+                <div class="bg-white dark:bg-gray-700 p-6 rounded-lg shadow-md">
+                    <h4 class="text-lg font-semibold mb-4">Quick Facts</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-primary rounded-full mr-3"></span>
+                            <span class="text-gray-600 dark:text-gray-300">Grade 12 Student</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-primary rounded-full mr-3"></span>
+                            <span class="text-gray-600 dark:text-gray-300">Science Track Focus</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-primary rounded-full mr-3"></span>
+                            <span class="text-gray-600 dark:text-gray-300">Future Scientist</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-primary rounded-full mr-3"></span>
+                            <span class="text-gray-600 dark:text-gray-300">Research Enthusiast</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-primary rounded-full mr-3"></span>
+                            <span class="text-gray-600 dark:text-gray-300">Gavel Club Leader</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-primary rounded-full mr-3"></span>
+                            <span class="text-gray-600 dark:text-gray-300">MUN Participant</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-primary rounded-full mr-3"></span>
+                            <span class="text-gray-600 dark:text-gray-300">Public Speaking Expert</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Section -->
+    <section id="academics" class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <h3 class="text-3xl font-bold text-center mb-12">Academic Information</h3>
+            <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-8 border border-gray-200 dark:border-gray-700">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-primary">Current Education</h4>
+                        <div class="space-y-3">
+                            <div class="flex justify-between">
+                                <span class="font-medium">Grade Level:</span>
+                                <span class="text-gray-600 dark:text-gray-300">Grade 12</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="font-medium">Track:</span>
+                                <span class="text-gray-600 dark:text-gray-300">Science</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="font-medium">Academic Year:</span>
+                                <span class="text-gray-600 dark:text-gray-300">2025-2026</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold mb-4 text-primary">School Information</h4>
+                        <div class="space-y-3">
+                            <div>
+                                <span class="font-medium block">School:</span>
+                                <span class="text-gray-600 dark:text-gray-300">Liquidnet Family High School</span>
+                            </div>
+                            <div>
+                                <span class="font-medium block">Location:</span>
+                                <span class="text-gray-600 dark:text-gray-300">Agahozo Shalom Youth Village</span>
+                            </div>
+                            <div>
+                                <span class="font-medium block">Program:</span>
+                                <span class="text-gray-600 dark:text-gray-300">Science Education</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subjects Section -->
+    <section id="subjects" class="py-16 bg-gray-50 dark:bg-gray-800 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <h3 class="text-3xl font-bold text-center mb-12">Core Subjects</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Physics -->
+                <div class="bg-white dark:bg-gray-700 rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-blue-100 dark:bg-blue-900 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-3 text-blue-600 dark:text-blue-400">Physics</h4>
+                    <p class="text-gray-600 dark:text-gray-300 mb-4">
+                        Exploring the fundamental principles of matter, energy, and their interactions in the universe.
+                    </p>
+                    <ul class="text-sm text-gray-500 dark:text-gray-400 space-y-1">
+                        <li>• Mechanics & Motion</li>
+                        <li>• Electricity & Magnetism</li>
+                        <li>• Waves & Optics</li>
+                        <li>• Modern Physics</li>
+                    </ul>
+                </div>
+
+                <!-- Chemistry -->
+                <div class="bg-white dark:bg-gray-700 rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-green-100 dark:bg-green-900 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-green-600 dark:text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 7.172V5L8 4z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-3 text-green-600 dark:text-green-400">Chemistry</h4>
+                    <p class="text-gray-600 dark:text-gray-300 mb-4">
+                        Understanding the composition, structure, and properties of substances and their transformations.
+                    </p>
+                    <ul class="text-sm text-gray-500 dark:text-gray-400 space-y-1">
+                        <li>• Organic Chemistry</li>
+                        <li>• Inorganic Chemistry</li>
+                        <li>• Physical Chemistry</li>
+                        <li>• Analytical Methods</li>
+                    </ul>
+                </div>
+
+                <!-- Biology -->
+                <div class="bg-white dark:bg-gray-700 rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-purple-100 dark:bg-purple-900 rounded-lg flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-purple-600 dark:text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-semibold mb-3 text-purple-600 dark:text-purple-400">Biology</h4>
+                    <p class="text-gray-600 dark:text-gray-300 mb-4">
+                        Studying living organisms, their structure, function, growth, and evolution.
+                    </p>
+                    <ul class="text-sm text-gray-500 dark:text-gray-400 space-y-1">
+                        <li>• Cell Biology</li>
+                        <li>• Genetics & Evolution</li>
+                        <li>• Ecology & Environment</li>
+                        <li>• Human Physiology</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goals Section -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <h3 class="text-3xl font-bold text-center mb-12">Academic Goals & Aspirations</h3>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gradient-to-br from-primary to-purple-600 rounded-lg p-8 text-white">
+                    <h4 class="text-xl font-semibold mb-4">Short-term Goals</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-white rounded-full mr-3 mt-2"></span>
+                            <span>Excel in Grade 12 final examinations</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-white rounded-full mr-3 mt-2"></span>
+                            <span>Deepen understanding in core science subjects</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-white rounded-full mr-3 mt-2"></span>
+                            <span>Participate in science competitions</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg p-8">
+                    <h4 class="text-xl font-semibold mb-4 text-primary">Future Aspirations</h4>
+                    <ul class="space-y-3 text-gray-600 dark:text-gray-300">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-primary rounded-full mr-3 mt-2"></span>
+                            <span>Pursue higher education in sciences</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-primary rounded-full mr-3 mt-2"></span>
+                            <span>Contribute to scientific research</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-primary rounded-full mr-3 mt-2"></span>
+                            <span>Make a positive impact in Rwanda's development</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-50 dark:bg-gray-800 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+            <h3 class="text-3xl font-bold mb-8">Get In Touch</h3>
+            <p class="text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
+                Interested in collaborating on science projects or academic discussions? Feel free to reach out!
+            </p>
+            <div class="bg-white dark:bg-gray-700 rounded-lg shadow-md p-6 max-w-md mx-auto">
+                <h4 class="font-semibold mb-4">Contact Information</h4>
+                <div class="space-y-3 text-sm">
+                    <div class="flex items-center justify-center">
+                        <svg class="w-4 h-4 text-primary mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C20.832 18.477 19.246 18 17.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                        <span class="text-gray-600 dark:text-gray-300">Liquidnet Family High School</span>
+                    </div>
+                    <div class="flex items-center justify-center">
+                        <svg class="w-4 h-4 text-primary mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                        <span class="text-gray-600 dark:text-gray-300">Agahozo Shalom Youth Village</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-700 py-8 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-gray-600 dark:text-gray-400">
+                © 2024 NIYOMUKIZA EDDY. Aspiring Scientist & Grade 12 Student.
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
